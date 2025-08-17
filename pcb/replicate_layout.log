@@ -1,0 +1,165 @@
+07-11 23:37:23 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 409:Plugin executed on: 'linux'
+07-11 23:37:23 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 410:Plugin executed with python version: '3.13.5 (main, Jun 21 2025, 09:35:00) [GCC 15.1.1 20250425]'
+07-11 23:37:23 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 411:KiCad build version: 9.0.3
+07-11 23:37:23 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 412:Plugin version: 4.0.2
+07-11 23:37:23 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 413:Frame repr: <wx._core.Frame object at 0x7f0345d9af90>
+07-11 23:37:23 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 437:Preparing replicator with OPAMP1 as a reference
+07-11 23:37:23 com_github_MitjaNemec_ReplicateLayout.replicate_layout 117:getting a list of all footprints on board
+07-11 23:37:23 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 485:source anchor footprint is 'OPAMP1'
+Located on: ['/current sense amplifier C/']
+With filenames: ['current-sense-amplifier.kicad_sch']
+With sheet_id:['/current sense amplifier C/']
+07-11 23:37:23 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 492:Corresponding footprints are 
+[('OPAMP3', ['/current sense amplifier A/']), ('OPAMP2', ['/current sense amplifier B/']), ('OPAMP1', ['/current sense amplifier C/'])]
+07-11 23:37:23 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 504:Showing dialog
+07-11 23:37:23 com_github_MitjaNemec_ReplicateLayout.replicate_layout 472:constructing a list of sheets suitable for replication on level:'/current sense amplifier C/', file:'current-sense-amplifier.kicad_sch'
+07-11 23:37:23 com_github_MitjaNemec_ReplicateLayout.replicate_layout 509:suitable sheets are:[['/current sense amplifier A/'], ['/current sense amplifier B/']]
+07-11 23:37:23 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1507:Level selected: ['/current sense amplifier C/']
+07-11 23:37:23 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1331:Filtering list of tracks
+07-11 23:37:23 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 510:Toolbar position: wx.Point(1492, 65)
+07-11 23:37:23 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 515:Dialog position: wx.Point(1053, 65)
+07-11 23:37:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 472:constructing a list of sheets suitable for replication on level:'/current sense amplifier C/', file:'current-sense-amplifier.kicad_sch'
+07-11 23:37:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 509:suitable sheets are:[['/current sense amplifier A/'], ['/current sense amplifier B/']]
+07-11 23:37:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1507:Level selected: ['/current sense amplifier C/']
+07-11 23:37:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1331:Filtering list of tracks
+07-11 23:37:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1337:Track group: , src group:
+07-11 23:37:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1337:Track group: , src group:
+07-11 23:37:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1337:Track group: , src group:
+07-11 23:37:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1337:Track group: , src group:
+07-11 23:37:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1337:Track group: , src group:
+07-11 23:37:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1337:Track group: , src group:
+07-11 23:37:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1337:Track group: , src group:
+07-11 23:37:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1337:Track group: , src group:
+07-11 23:37:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1337:Track group: , src group:
+07-11 23:37:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1337:Track group: , src group:
+07-11 23:37:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1337:Track group: , src group:
+07-11 23:37:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1337:Track group: , src group:
+07-11 23:37:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1337:Track group: , src group:
+07-11 23:37:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1337:Track group: , src group:
+07-11 23:37:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1337:Track group: , src group:
+07-11 23:37:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1337:Track group: , src group:
+07-11 23:37:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1337:Track group: , src group:
+07-11 23:37:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1337:Track group: , src group:
+07-11 23:37:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1337:Track group: , src group:
+07-11 23:37:26 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1337:Track group: , src group:
+07-11 23:37:29 com_github_MitjaNemec_ReplicateLayout.replicate_layout 472:constructing a list of sheets suitable for replication on level:'/current sense amplifier C/', file:'current-sense-amplifier.kicad_sch'
+07-11 23:37:29 com_github_MitjaNemec_ReplicateLayout.replicate_layout 509:suitable sheets are:[['/current sense amplifier A/'], ['/current sense amplifier B/']]
+07-11 23:37:29 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 248:Replicating layout
+07-11 23:37:29 com_github_MitjaNemec_ReplicateLayout.replicate_layout 288:Starting replication of sheets: [['/current sense amplifier A/'], ['/current sense amplifier B/']]
+on level: ['/current sense amplifier C/']
+with tracks=True, zone=True, text=True, text=True, intersecting=False, remove=False, locked footprints=False, group_only=True
+07-11 23:37:29 root 340:updating GUI message: 'Preparing for replication'
+07-11 23:37:29 com_github_MitjaNemec_ReplicateLayout.replicate_layout 358:Getting the list of source footprints
+07-11 23:37:29 root 345:updating GUI with: 0
+07-11 23:37:29 com_github_MitjaNemec_ReplicateLayout.replicate_layout 368:Getting the list of all the remaining footprints
+07-11 23:37:29 com_github_MitjaNemec_ReplicateLayout.replicate_layout 375:Getting source tracks
+07-11 23:37:29 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1331:Filtering list of tracks
+07-11 23:37:29 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1337:Track group: , src group:
+07-11 23:37:29 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1337:Track group: , src group:
+07-11 23:37:29 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1337:Track group: , src group:
+07-11 23:37:29 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1337:Track group: , src group:
+07-11 23:37:29 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1337:Track group: , src group:
+07-11 23:37:29 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1337:Track group: , src group:
+07-11 23:37:29 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1337:Track group: , src group:
+07-11 23:37:29 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1337:Track group: , src group:
+07-11 23:37:29 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1337:Track group: , src group:
+07-11 23:37:29 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1337:Track group: , src group:
+07-11 23:37:29 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1337:Track group: , src group:
+07-11 23:37:29 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1337:Track group: , src group:
+07-11 23:37:29 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1337:Track group: , src group:
+07-11 23:37:29 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1337:Track group: , src group:
+07-11 23:37:29 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1337:Track group: , src group:
+07-11 23:37:29 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1337:Track group: , src group:
+07-11 23:37:29 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1337:Track group: , src group:
+07-11 23:37:29 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1337:Track group: , src group:
+07-11 23:37:29 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1337:Track group: , src group:
+07-11 23:37:29 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1337:Track group: , src group:
+07-11 23:37:29 com_github_MitjaNemec_ReplicateLayout.replicate_layout 379:Getting source zones
+07-11 23:37:29 com_github_MitjaNemec_ReplicateLayout.replicate_layout 383:Getting source text items
+07-11 23:37:29 com_github_MitjaNemec_ReplicateLayout.replicate_layout 387:Getting source drawing items
+07-11 23:37:29 root 340:updating GUI message: 'Replicating footprints'
+07-11 23:37:29 com_github_MitjaNemec_ReplicateLayout.replicate_layout 861:Replicating footprints
+07-11 23:37:29 com_github_MitjaNemec_ReplicateLayout.replicate_layout 868:Replicating footprints on sheet ['/current sense amplifier A/']
+07-11 23:37:29 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:5a0c783d-eb38-4b58-8c51-a3173107f770
+07-11 23:37:29 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:9ec8a75c-ce47-4bff-9bb9-95df81a34f75
+07-11 23:37:29 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:94ee5bed-8587-4096-a5a5-c671d64f9a38
+07-11 23:37:29 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:b3ddfb68-9900-4ae2-a90c-c6e6f5fc946a
+07-11 23:37:29 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:4f822fe0-3793-4d7f-8f4c-e36d0853e0b0
+07-11 23:37:29 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:cdacfc04-f3f9-47da-b87e-d61221341724
+07-11 23:37:29 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:559af8b3-5cf1-493d-b1fb-5b1cdf9ce4eb
+07-11 23:37:29 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:f12657b3-2f80-4b86-94c3-3d5987e55350
+07-11 23:37:29 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:c4788f83-4304-43da-8c0a-90447eefa3ef
+07-11 23:37:29 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:ceeeda8b-dcb4-4a3c-9c2a-0a3ea8dbf19f
+07-11 23:37:29 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:67b8169a-e503-41b3-96b2-e3e563b16e68
+07-11 23:37:29 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:234a245d-b70e-4eac-b587-787b03ca5352
+07-11 23:37:29 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:91cafc91-afa5-4f07-8f77-1fe8a6d35613
+07-11 23:37:29 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:e00761c7-02bf-4ed8-84c0-1a9040d07988
+07-11 23:37:29 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:fa6f9f33-ccc0-4127-aadf-e5956efdabbc
+07-11 23:37:29 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:9c63a6b9-8bea-4465-b6ca-153f399c7b33
+07-11 23:37:29 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:9ae78c5d-8c18-4ca3-9679-f5e2fa4213d7
+07-11 23:37:29 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:578f5d69-5c4b-498d-a3b6-74cf68ee7f51
+07-11 23:37:29 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:09cd5208-70a3-4c22-94cf-89a891cab1fc
+07-11 23:37:29 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:f62004ff-be01-4569-a9be-4ec01422cf1b
+07-11 23:37:29 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:7fb8a23a-06f0-48e8-b8fe-e157e711c50d
+07-11 23:37:29 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:623100cf-6f24-4a6e-8f11-028b16ba2d4f
+07-11 23:37:29 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:d94290fb-1bd8-424f-b888-a6ab5dca869b
+07-11 23:37:29 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:9eea6f45-812c-48e4-b924-5ee1d742db33
+07-11 23:37:29 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:8cd42367-edf2-4f41-bdcd-31302b4e93f0
+07-11 23:37:29 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:f9bcf210-77eb-4a0f-97a8-1c67e9cace78
+07-11 23:37:29 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:5d68ec24-ed78-4e1d-b3a1-b525b63a40b0
+07-11 23:37:29 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:7a88ce4c-b8b2-479c-82cc-727bfbabac78
+07-11 23:37:29 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:965e5807-8ed5-4c27-877a-f260b78b651c
+07-11 23:37:29 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:984c9b13-ee13-4f4e-be17-19cd6d44fc10
+07-11 23:37:29 com_github_MitjaNemec_ReplicateLayout.replicate_layout 868:Replicating footprints on sheet ['/current sense amplifier B/']
+07-11 23:37:29 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:5a0c783d-eb38-4b58-8c51-a3173107f770
+07-11 23:37:29 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:058c1f75-78ae-4695-884e-3e5ead440242
+07-11 23:37:29 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:94ee5bed-8587-4096-a5a5-c671d64f9a38
+07-11 23:37:29 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:e377c754-1f25-41fe-9169-ad0825a84c71
+07-11 23:37:29 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:4f822fe0-3793-4d7f-8f4c-e36d0853e0b0
+07-11 23:37:29 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:d68e340b-aa5e-4da1-af31-c835822486f2
+07-11 23:37:29 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:559af8b3-5cf1-493d-b1fb-5b1cdf9ce4eb
+07-11 23:37:29 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:f3fbd742-2c93-4534-9da6-ec3a16064326
+07-11 23:37:29 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:c4788f83-4304-43da-8c0a-90447eefa3ef
+07-11 23:37:29 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:e3f898bb-7f77-4c09-89d1-ad4de1d69630
+07-11 23:37:29 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:67b8169a-e503-41b3-96b2-e3e563b16e68
+07-11 23:37:29 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:298f3839-d75f-40a2-83f5-7e3417c03813
+07-11 23:37:29 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:91cafc91-afa5-4f07-8f77-1fe8a6d35613
+07-11 23:37:29 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:114706f2-4c04-408f-8096-604a5f7461fa
+07-11 23:37:29 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:fa6f9f33-ccc0-4127-aadf-e5956efdabbc
+07-11 23:37:29 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:bbe6f862-5bdd-4e1f-997a-035acb4a29e6
+07-11 23:37:29 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:9ae78c5d-8c18-4ca3-9679-f5e2fa4213d7
+07-11 23:37:29 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:74a6075c-8cfa-40c8-b71c-c5e9e1e1f9d1
+07-11 23:37:29 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:09cd5208-70a3-4c22-94cf-89a891cab1fc
+07-11 23:37:29 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:d3de9301-d7df-4c1a-b5d6-36e0e1ce0748
+07-11 23:37:29 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:7fb8a23a-06f0-48e8-b8fe-e157e711c50d
+07-11 23:37:29 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:f6ea883a-704f-4b74-bc61-eee583c6f39e
+07-11 23:37:29 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:d94290fb-1bd8-424f-b888-a6ab5dca869b
+07-11 23:37:29 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:43dbedb2-1d87-425f-bcb2-591074781027
+07-11 23:37:29 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:8cd42367-edf2-4f41-bdcd-31302b4e93f0
+07-11 23:37:29 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:884394df-6a4d-4111-a5b5-6d6960cded0d
+07-11 23:37:29 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:5d68ec24-ed78-4e1d-b3a1-b525b63a40b0
+07-11 23:37:29 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:b3ca0059-8d9c-47ef-9039-9646062c248a
+07-11 23:37:29 com_github_MitjaNemec_ReplicateLayout.replicate_layout 985:Src text UUid:965e5807-8ed5-4c27-877a-f260b78b651c
+07-11 23:37:29 com_github_MitjaNemec_ReplicateLayout.replicate_layout 986:Dst text UUid:1f93f281-7a2b-4944-8589-dce0890e0d4b
+07-11 23:37:29 root 340:updating GUI message: 'Replicating tracks'
+07-11 23:37:29 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1009:Replicating tracks
+07-11 23:37:29 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1015:Replicating tracks on sheet ['/current sense amplifier A/']
+07-11 23:37:29 com_github_MitjaNemec_ReplicateLayout.replicate_layout 792:Net pairs for sheet ['/current sense amplifier A/'] :[('GND', 'GND'), ('Net-(OPAMP1-IN+)', 'Net-(OPAMP3-IN+)'), ('/SHUNT_C_HS', '/SHUNT_A_HS'), ('Net-(OPAMP1-IN-)', 'Net-(OPAMP3-IN-)'), ('/SHUNT_C_OUT', '/SHUNT_A_OUT'), ('+3.3V', '+3.3V')]
+07-11 23:37:29 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1015:Replicating tracks on sheet ['/current sense amplifier B/']
+07-11 23:37:29 com_github_MitjaNemec_ReplicateLayout.replicate_layout 792:Net pairs for sheet ['/current sense amplifier B/'] :[('/SHUNT_C_HS', '/SHUNT_B_HS'), ('GND', 'GND'), ('/SHUNT_C_OUT', '/SHUNT_B_OUT'), ('Net-(OPAMP1-IN-)', 'Net-(OPAMP2-IN-)'), ('Net-(OPAMP1-IN+)', 'Net-(OPAMP2-IN+)'), ('+3.3V', '+3.3V')]
+07-11 23:37:29 root 340:updating GUI message: 'Replicating zones'
+07-11 23:37:29 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1079:Replicating zones
+07-11 23:37:29 root 345:updating GUI with: 0
+07-11 23:37:29 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1086:Replicating zones on sheet ['/current sense amplifier A/']
+07-11 23:37:29 com_github_MitjaNemec_ReplicateLayout.replicate_layout 792:Net pairs for sheet ['/current sense amplifier A/'] :[('GND', 'GND'), ('Net-(OPAMP1-IN+)', 'Net-(OPAMP3-IN+)'), ('/SHUNT_C_HS', '/SHUNT_A_HS'), ('Net-(OPAMP1-IN-)', 'Net-(OPAMP3-IN-)'), ('/SHUNT_C_OUT', '/SHUNT_A_OUT'), ('+3.3V', '+3.3V')]
+07-11 23:37:29 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1086:Replicating zones on sheet ['/current sense amplifier B/']
+07-11 23:37:29 com_github_MitjaNemec_ReplicateLayout.replicate_layout 792:Net pairs for sheet ['/current sense amplifier B/'] :[('/SHUNT_C_HS', '/SHUNT_B_HS'), ('GND', 'GND'), ('/SHUNT_C_OUT', '/SHUNT_B_OUT'), ('Net-(OPAMP1-IN-)', 'Net-(OPAMP2-IN-)'), ('Net-(OPAMP1-IN+)', 'Net-(OPAMP2-IN+)'), ('+3.3V', '+3.3V')]
+07-11 23:37:29 root 340:updating GUI message: 'Replicating text'
+07-11 23:37:29 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1168:Replicating text
+07-11 23:37:29 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1175:Replicating text on sheet ['/current sense amplifier A/']
+07-11 23:37:29 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1175:Replicating text on sheet ['/current sense amplifier B/']
+07-11 23:37:29 root 340:updating GUI message: 'Replicating drawings'
+07-11 23:37:29 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1219:Replicating drawings
+07-11 23:37:29 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1225:Replicating drawings on sheet ['/current sense amplifier A/']
+07-11 23:37:29 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1225:Replicating drawings on sheet ['/current sense amplifier B/']
+07-11 23:37:29 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 264:Replication complete
